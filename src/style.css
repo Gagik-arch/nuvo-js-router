@@ -1,0 +1,13 @@
+body {
+    margin: 0
+}
+
+.home_navbar {
+    display: flex;
+    gap: 0 40px
+}
+
+.row {
+    display: flex;
+    gap: 0 20px
+}
